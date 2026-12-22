@@ -1,4 +1,4 @@
-# flash fireware
+# flash firmware
 * **Step 1:** \
 Hold down the BOOTSEL button on the Pico W and connect it to your PC via USB; the PC will automatically open the drive folder.
 <p align="center">
@@ -36,6 +36,8 @@ scan on  # Wait 5-6 seconds.
 devices  # List the devices and locate the entry named "Nevermore" or "picowota".
 # connect <bt_address> Optional manual connection test
 ```
+
+If you are unable to connect via Bluetooth, try disabling the Wi-Fi on the Raspberry Pi host and then test again.
 
 <p align="center">
   <img src="image/bt.png" width="940" height="240">
